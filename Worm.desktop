@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Worm
+Comment=2-player worm game — co-developed with AI
+Exec=bash -c '"$(dirname "%k")/run.sh"'
+Icon=applications-games
+Terminal=false
+Categories=Game;
